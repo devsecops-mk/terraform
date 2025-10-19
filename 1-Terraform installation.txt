@@ -2,9 +2,7 @@
 Terraform from scratch
 
 
-
-
-Terraofrm - Iaac Infrastructure as a Code
+Terraform - Iaac Infrastructure as a Code
 CM -> Configuration as a Code
 CRUD
 Creation of configuration
@@ -37,8 +35,8 @@ Terraform , Pulumi, Cloud information are same ....
 
 Installation required in Laptop
 ===============================
-1. Install and configure terraform
-2. Install and configure Aws Cli
+1. Install and configure terraform.
+2. Install and configure Aws Cli.
 
 
 Install the AWS CLI
@@ -62,7 +60,7 @@ Install the Terraform
 -> We dont need to run the install like normal setup file. 
 -> Just Extract the Terraform Zip folder and keep the terraform.exe in any folder we know.
 -> We need to give the terraform.exe path in Environment variables section for accessing.
--> Search for Environment Variables in windows search and open 
+-> Search for Environment Variables in windows search and open.
 -> To set for all the users in laptop goto -> system variables -> select Path and Click on Edit -> Click on New  -> paste the terraform.exe folder path here.
 -> We can check if it working or not by opening GitBash and type terraform.
 
