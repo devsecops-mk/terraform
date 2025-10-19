@@ -1,0 +1,69 @@
+##### 
+Terraform from scratch
+
+
+
+
+Terraofrm - Iaac Infrastructure as a Code
+CM -> Configuration as a Code
+CRUD
+Creation of configuration
+Reading the Configuration
+Update the Configuration
+Delete the configuration
+
+
+Infra as a code
+===============
+Version control
+Automatic CRUD
+
+Consistent infra -> 
+Inventory -> What are the services we are using in cloud
+Cost Optimisation -> We can minimise the cost with usage of infra by automating the tasks
+Time Saving and no human errors
+Dependency -> SG, EC2, and then R53
+Modular reusable infra
+
+Terraform , Pulumi, Cloud information are same ....
+
+-> Terraform is used to create infrastructure.
+-> No need to install in EC2.
+-> We can directly install in our laptop.
+
+-> Terraform is used providers to connect through.
+-> We can install terraform in laptop and connect to AWS to create or modify the infrastructur.
+-> To connect the AWS through our laptop we need AWS Cli.
+
+Installation required in Laptop
+===============================
+1. Install and configure terraform
+2. Install and configure Aws Cli
+
+
+Install the AWS CLI
+===================
+-> Download and install AWS CLI from online and install as per the default settings.
+-> We can check or use it by opening the GitBash or Powershell. 
+-> Check AWS CLI version by typing aws --version
+-> Configure the AWS account by typing the "aws configure"
+-> Go to Aws console online and login, goto IAM and select existing user or create new user. 
+-> Click on the user and create access key.
+-> Copy the access key ID and passcode.
+-> Enter the Access key and passcode in AWS CLI Configure window and select the region if you want.
+
+*** Now the AWS CLI was installed and configured in our laptop or system.
+
+
+
+Install the Terraform
+======================
+-> Download the Terraform as per the laptop configuration.
+-> We dont need to run the install like normal setup file. 
+-> Just Extract the Terraform Zip folder and keep the terraform.exe in any folder we know.
+-> We need to give the terraform.exe path in Environment variables section for accessing.
+-> Search for Environment Variables in windows search and open 
+-> To set for all the users in laptop goto -> system variables -> select Path and Click on Edit -> Click on New  -> paste the terraform.exe folder path here.
+-> We can check if it working or not by opening GitBash and type terraform.
+
+
